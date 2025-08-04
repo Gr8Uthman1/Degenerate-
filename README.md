@@ -1,0 +1,2 @@
+# Degenerate-
+Basics on degenerate 
